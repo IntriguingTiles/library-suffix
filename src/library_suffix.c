@@ -165,6 +165,8 @@ const char *Q_ArchitectureStringByID( int arch, unsigned int abi, int endianness
 		break;
 	case ARCHITECTURE_WASM:
 		return is64 ? "wasm64" : "wasm32";
+	case ARCHITECTURE_S390X:
+		return "s390x";
 	}
 
 	return is64 ?

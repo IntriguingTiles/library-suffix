@@ -81,6 +81,7 @@ Then you can use another oneliner to query all variables:
 #undef XASH_RISCV_DOUBLEFP
 #undef XASH_RISCV_SINGLEFP
 #undef XASH_RISCV_SOFTFP
+#undef XASH_S390X
 #undef XASH_SERENITY
 #undef XASH_SUNOS
 #undef XASH_TERMUX
@@ -257,6 +258,9 @@ Then you can use another oneliner to query all variables:
 		#define XASH_64BIT 1
 	#endif
 	#define XASH_WASM 1
+#elif defined __s390x__
+	#define XASH_S390X 1
+	#define XASH_64BIT 1
 #else
 	#error "Place your architecture name here! If this is a mistake, try to fix conditions above and report a bug"
 #endif
