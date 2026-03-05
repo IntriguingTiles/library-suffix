@@ -39,6 +39,8 @@ For more information, please refer to <http://unlicense.org/>
 	#define OS_LIB_EXT "dll"
 #elif XASH_PSP
 	#define OS_LIB_EXT "prx"
+#elif XASH_WIIU
+	#define OS_LIB_EXT "rpl"
 #elif XASH_POSIX
 	#define OS_LIB_EXT "so"
 #else

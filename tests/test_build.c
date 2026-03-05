@@ -25,6 +25,7 @@ static struct
 { PLATFORM_PSVITA,        "psvita" },
 { PLATFORM_WASI,          "wasi" },
 { PLATFORM_HURD,          "hurd" },
+{ PLATFORM_WIIU,		  "wiiu" },
 };
 
 static struct
